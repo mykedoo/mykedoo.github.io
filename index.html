@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kedo · Kendi kedin, ekranında</title>
+<meta name="description" content="Kedo, kendi kedine benzeyen pixel art bir kediyi Windows masaüstüne getirir. Su içmeyi ve mola vermeyi hatırlatır, Pomodoro ile odaklanmana eşlik eder.">
+<meta property="og:title" content="Kedo · Kendi kedin, ekranında">
+<meta property="og:description" content="Sana su içmeyi o hatırlatır. Windows için masaüstü kedi arkadaşı.">
+<meta property="og:image" content="https://mykedoo.github.io/og.png">
+<meta property="og:url" content="https://mykedoo.github.io/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="alternate" hreflang="en" href="https://mykedoo.github.io/en.html">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <a class="logo" href="/">ked<span>o</span></a>
+    <nav>
+      <a href="#ozellikler">Özellikler</a>
+      <a href="#fiyat">Fiyat</a>
+      <a href="#sss">SSS</a>
+      <a href="en.html">EN</a>
+    </nav>
+  </header>
+
+  <div class="hero">
+    <h1>Kendi kedin, ekranında.<br>Sana su içmeyi o hatırlatır.</h1>
+    <p>Kedo, desen ve renklerini kendi kedinin fotoğrafından alan pixel art bir kediyi Windows masaüstüne getirir. Çalışırken yanında dolaşır, laf atar, mola vermeni hatırlatır.</p>
+    <div class="btns">
+      <a class="btn primary" href="#bekleme">Çıkınca haber ver</a>
+    </div>
+    <!-- VİDEO: Gerçek kedi → pixel art hâli → masaüstünde balon gösteren 6-10 sn'lik sessiz çekim hazır olunca bu GIF'in yerine <video autoplay muted loop playsinline> konacak. -->
+    <div class="demo" id="demo" role="img" aria-label="Sarman pixel art kedi masaüstünde yürüyüp oturuyor ve konuşma balonunda su içmeyi hatırlatıyor"><div class="d-win"></div><div class="d-bar"></div><div class="d-cat"></div><div class="d-bub"></div></div>
+    <p class="small">Windows 10 ve 11 için. Fotoğrafın bilgisayarından çıkmaz.</p>
+  </div>
+
+  <section id="ozellikler">
+    <h2>Kedo neler yapar?</h2>
+    <div class="grid">
+      <div class="card"><h3>Kedine benzet</h3><p>Kedinin fotoğrafını ver, Kedo deseni ve renkleri otomatik seçsin. İstersen 9 hazır kedi ve 5 desenle elle ayarla. Her şey bilgisayarında olur.</p></div>
+      <div class="card"><h3>Su sayacı</h3><p>Kedin su içme zamanını hatırlatır, gün içinde kaç bardak içtiğini sayar.</p></div>
+      <div class="card"><h3>Pomodoro ve odak modu</h3><p>Odaklanırken kedin sessizce uyur, süre dolunca mola vermeni söyler.</p></div>
+      <div class="card"><h3>Mola, göz ve duruş</h3><p>Belirlediğin aralıklarla kalkıp gerinmeyi, gözlerini dinlendirmeyi ve dik oturmayı hatırlatır. Kendi hatırlatıcılarını da ekleyebilirsin.</p></div>
+      <div class="card"><h3>4 kişilik</h3><p>Neşeli, huysuz, tembel ya da şımarık. Kedin ona göre konuşur.</p></div>
+      <div class="card"><h3>Oyunda rahatsız etmez</h3><p>Tam ekran bir uygulama açıkken kendiliğinden gizlenir.</p></div>
+    </div>
+    <div class="cats"><img src="kediler.png" alt="Kedo'daki dokuz hazır pixel art kedi: siyam, sarman, gri tekir, kahverengi tekir, siyah, beyaz, smokin, üç renkli ve mavi gri"></div>
+  </section>
+
+  <section>
+    <h2>Kedin sana ne der?</h2>
+    <div class="bubbles">
+      <span class="bubble">Ben suyumu içtim. Sıra sende.</span>
+      <span class="bubble">Kalk biraz. Sandalye seni yutacak.</span>
+      <span class="bubble">Ekrana değil bana bak!</span>
+      <span class="bubble">Bir bardak su… sonra hep beraber uyuruz.</span>
+    </div>
+  </section>
+
+  <section id="fiyat">
+    <h2>Fiyat</h2>
+    <div class="card price">
+      <div>Kedo tam sürüm</div>
+      <div class="amount">4,99 $</div>
+      <div class="small">Tek seferlik ödeme, abonelik yok. Fiyat ödeme sayfasında yerel para biriminde ve vergiler dahil gösterilir.</div>
+      <ul>
+        <li>1 kendi kedin (desen ve renk fotoğraftan)</li>
+        <li>Tüm hatırlatıcılar, su sayacı, Pomodoro</li>
+        <li>4 kişiliğin tamamı, Türkçe ve İngilizce balonlar</li>
+        <li>Ek kediler: yakında</li>
+      </ul>
+      <!-- PADDLE / STORE: Satış açılınca bu düğme "Siteden al" + "Microsoft Store'dan al" ikilisiyle değişecek -->
+      <a class="btn primary" href="#bekleme">Çıkınca haber ver</a>
+      <p class="small">Satış açıldığında Kedo'yu bu siteden ya da Microsoft Store'dan aynı fiyatla alabileceksin.</p>
+    </div>
+  </section>
+
+  <section id="bekleme">
+    <h2>Çıkınca haber verelim</h2>
+    <!-- FORM: Bir e-posta servisine bağlanacak (action boş). Onay kutusu zorunlu ve önceden işaretli değil. -->
+    <form class="wait" action="" method="post" onsubmit="return false">
+      <input type="email" name="email" placeholder="e-posta adresin" required>
+      <label><input type="checkbox" name="consent" required> Kedo'nun çıkışı ve kampanyaları hakkında e-posta almayı kabul ediyorum. İstediğim zaman ayrılabilirim.</label>
+      <label>Verilerinin nasıl işlendiğini <a href="gizlilik.html">Gizlilik ve KVKK Aydınlatma Metni</a>'nde okuyabilirsin.</label>
+      <button class="btn primary" type="submit">Haber ver</button>
+    </form>
+  </section>
+
+  <section id="sss">
+    <h2>Sık sorulanlar</h2>
+    <details><summary>Fotoğrafım bir yere yükleniyor mu?</summary><p>Hayır. Fotoğrafın bilgisayarında, cihazdaki küçük bir modelle işlenir; hiçbir yere yüklenmez.</p></details>
+    <details><summary>Kedi birebir benim kedim gibi mi olacak?</summary><p>Kedo fotoğraftan kedine en yakın deseni ve renkleri seçer, istersen elle düzeltirsin. Sonuç kedine benzeyen pixel art bir kedidir, fotoğrafın birebir kopyası değildir.</p></details>
+    <details><summary>Hangi sistemlerde çalışır?</summary><p>Windows 10 ve Windows 11. Şimdilik tek monitörde çalışır.</p></details>
+    <details><summary>Nereden satın alabileceğim?</summary><p>İki yol olacak, fiyat aynı. <b>Microsoft Store:</b> Kedo'yu Store'dan indirip tam sürümü Store hesabınla alırsın. <b>Bu site:</b> ödemeden sonra e-postana bir lisans anahtarı gelir; Kedo'yu Store'dan ücretsiz indirip anahtarı girdiğinde tam sürüm açılır.</p></details>
+    <details><summary>Abonelik var mı?</summary><p>Hayır. Bir kez öder, sonsuza kadar kullanırsın.</p></details>
+    <details><summary>İade alabilir miyim?</summary><p>Siteden alımlarda 14 gün içinde sebep belirtmeden iade isteyebilirsin. Ayrıntılar <a href="iade.html">İade Politikası</a>'nda.</p></details>
+  </section>
+</div>
+
+<footer>
+  <div class="wrap">
+    <a href="gizlilik.html">Gizlilik ve KVKK</a>
+    <a href="kosullar.html">Kullanım Koşulları</a>
+    <a href="iade.html">İade Politikası</a>
+    <a href="https://www.tiktok.com/@my_kedoo" rel="noopener">TikTok @my_kedoo</a>
+    <a href="mailto:mykedoo@proton.me">mykedoo@proton.me</a>
+    <p>© 2026 Kedo</p>
+  </div>
+</footer>
+<script src="demo.js"></script>
+</body>
+</html>
