@@ -271,3 +271,15 @@ mark.yer{background:#FFF3CD;color:inherit;padding:0 2px;border-radius:3px}
   .bekleme .dugmeler .btn{width:100%;justify-content:center}
   .bulunamadi .btn{margin-top:8px}
 }
+  .bulunamadi .btn{margin-top:8px}
+}
+/* bekleme formu (Buttondown) */
+.bekleme .bd-form{display:flex;flex-direction:column;gap:12px}
+.bekleme .bd-form .satir{display:flex;gap:10px}
+.bekleme .bd-form input[type=email]{flex:1;min-width:0;font:600 1rem var(--f-govde);padding:14px 16px;border:var(--kenar);border-radius:12px;background:#fff;color:var(--murekkep)}
+.bekleme .bd-form input[type=email]:focus-visible{outline:3px solid var(--murekkep);outline-offset:2px}
+.bekleme .bd-form .btn{background:var(--murekkep);color:#fff;white-space:nowrap}
+.bekleme .bd-form .onay{display:flex;gap:10px;align-items:flex-start;font-size:.88rem}
+.bekleme .bd-form .onay input{margin-top:3px;width:18px;height:18px;flex:none;accent-color:var(--murekkep)}
+.bekleme .kucuk-not.alt{margin:18px 0 8px;font-weight:700}
+@media (max-width:620px){.bekleme .bd-form .satir{flex-direction:column}.bekleme .bd-form .btn{justify-content:center}}
