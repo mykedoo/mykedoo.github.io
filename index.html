@@ -3,113 +3,172 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Kedo · Kendi kedin, ekranında</title>
-<meta name="description" content="Kedo, kendi kedine benzeyen pixel art bir kediyi Windows masaüstüne getirir. Su içmeyi ve mola vermeyi hatırlatır, Pomodoro ile odaklanmana eşlik eder.">
+<title>Kedo · Kendi kedin, ekranında | mykedoo</title>
+<meta name="description" content="Kedo, görev çubuğunun üstünde yaşayan pixel art bir kedi. Su içmeyi ve mola vermeyi hatırlatır, Pomodoro&#x27;da sen odaklanırken uyur. Windows 10 ve 11.">
+<link rel="canonical" href="https://mykedoo.github.io/">
+<link rel="alternate" hreflang="tr" href="https://mykedoo.github.io/">
+<link rel="alternate" hreflang="en" href="https://mykedoo.github.io/en.html">
+<link rel="alternate" hreflang="x-default" href="https://mykedoo.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="mykedoo">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:locale:alternate" content="en_US">
 <meta property="og:title" content="Kedo · Kendi kedin, ekranında">
 <meta property="og:description" content="Sana su içmeyi o hatırlatır. Windows için masaüstü kedi arkadaşı.">
-<meta property="og:image" content="https://mykedoo.github.io/og.png">
 <meta property="og:url" content="https://mykedoo.github.io/">
+<meta property="og:image" content="https://mykedoo.github.io/og_tr.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Turuncu tekir pixel art kedi ve &quot;Kendi kedin, ekranında.&quot; yazısı">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" type="image/png" href="favicon.png">
-<link rel="alternate" hreflang="en" href="https://mykedoo.github.io/en.html">
+<meta name="theme-color" content="#FFF7EC">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preload" href="Fredoka-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="Nunito-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="fonts.css">
 <link rel="stylesheet" href="style.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Kedo","applicationCategory":"LifestyleApplication","operatingSystem":"Windows 10, Windows 11","inLanguage":["tr","en"],"description":"Kedo, görev çubuğunun üstünde yaşayan pixel art bir kedi. Su içmeyi ve mola vermeyi hatırlatır, Pomodoro'da sen odaklanırken uyur. Windows 10 ve 11.","url":"https://mykedoo.github.io/","image":"https://mykedoo.github.io/og_tr.png","publisher":{"@type":"Organization","name":"mykedoo","email":"mykedoo@proton.me","sameAs":["https://www.tiktok.com/@my_kedoo"]}}
+</script>
 </head>
 <body>
-<div class="wrap">
-  <header>
-    <a class="logo" href="/">ked<span>o</span></a>
-    <nav>
-      <a href="#ozellikler">Özellikler</a>
-      <a href="#fiyat">Fiyat</a>
-      <a href="#sss">SSS</a>
-      <a href="en.html">EN</a>
+<a class="atla" href="#icerik">İçeriğe geç</a>
+<header class="ust">
+  <div class="wrap">
+    <a class="logo" href="./" aria-label="mykedoo ana sayfa"><img class="pixel" src="profil-sarman.png" width="38" height="38" alt=""><b style="font-weight:inherit">my<span>kedoo</span></b></a>
+    <nav class="menu" aria-label="Ana menü">
+      <a href="#nasil">Nasıl çalışır</a><a href="#ozellikler">Özellikler</a><a href="#fiyat">Fiyat</a><a href="#sss">SSS</a>
+      <a class="dil" href="en.html" hreflang="en" lang="en" aria-label="English">EN</a>
+      <a class="btn ana" href="#haber-ver">Haber ver</a>
     </nav>
-  </header>
-
-  <div class="hero">
-    <h1>Kendi kedin, ekranında.<br>Sana su içmeyi o hatırlatır.</h1>
-    <p>Kedo, desen ve renklerini kendi kedinin fotoğrafından alan pixel art bir kediyi Windows masaüstüne getirir. Çalışırken yanında dolaşır, laf atar, mola vermeni hatırlatır.</p>
-    <div class="btns">
-      <a class="btn primary" href="#bekleme">Çıkınca haber ver</a>
-    </div>
-    <!-- VİDEO: Gerçek kedi → pixel art hâli → masaüstünde balon gösteren 6-10 sn'lik sessiz çekim hazır olunca bu GIF'in yerine <video autoplay muted loop playsinline> konacak. -->
-    <div class="demo" id="demo" role="img" aria-label="Sarman pixel art kedi masaüstünde yürüyüp oturuyor ve konuşma balonunda su içmeyi hatırlatıyor"><div class="d-win"></div><div class="d-bar"></div><div class="d-cat"></div><div class="d-bub"></div></div>
-    <p class="small">Windows 10 ve 11 için. Fotoğrafın bilgisayarından çıkmaz.</p>
   </div>
-
-  <section id="ozellikler">
-    <h2>Kedo neler yapar?</h2>
-    <div class="grid">
-      <div class="card"><h3>Kedine benzet</h3><p>Kedinin fotoğrafını ver, Kedo deseni ve renkleri otomatik seçsin. İstersen 9 hazır kedi ve 5 desenle elle ayarla. Her şey bilgisayarında olur.</p></div>
-      <div class="card"><h3>Su sayacı</h3><p>Kedin su içme zamanını hatırlatır, gün içinde kaç bardak içtiğini sayar.</p></div>
-      <div class="card"><h3>Pomodoro ve odak modu</h3><p>Odaklanırken kedin sessizce uyur, süre dolunca mola vermeni söyler.</p></div>
-      <div class="card"><h3>Mola, göz ve duruş</h3><p>Belirlediğin aralıklarla kalkıp gerinmeyi, gözlerini dinlendirmeyi ve dik oturmayı hatırlatır. Kendi hatırlatıcılarını da ekleyebilirsin.</p></div>
-      <div class="card"><h3>4 kişilik</h3><p>Neşeli, huysuz, tembel ya da şımarık. Kedin ona göre konuşur.</p></div>
-      <div class="card"><h3>Oyunda rahatsız etmez</h3><p>Tam ekran bir uygulama açıkken kendiliğinden gizlenir.</p></div>
-    </div>
-    <div class="cats"><img src="kediler.png" alt="Kedo'daki dokuz hazır pixel art kedi: siyam, sarman, gri tekir, kahverengi tekir, siyah, beyaz, smokin, üç renkli ve mavi gri"></div>
-  </section>
-
-  <section>
-    <h2>Kedin sana ne der?</h2>
-    <div class="bubbles">
-      <span class="bubble">Ben suyumu içtim. Sıra sende.</span>
-      <span class="bubble">Kalk biraz. Sandalye seni yutacak.</span>
-      <span class="bubble">Ekrana değil bana bak!</span>
-      <span class="bubble">Bir bardak su… sonra hep beraber uyuruz.</span>
-    </div>
-  </section>
-
-  <section id="fiyat">
-    <h2>Fiyat</h2>
-    <div class="card price">
-      <div>Kedo tam sürüm</div>
-      <div class="amount">4,99 $</div>
-      <div class="small">Tek seferlik ödeme, abonelik yok. Fiyat ödeme sayfasında yerel para biriminde ve vergiler dahil gösterilir.</div>
-      <ul>
-        <li>1 kendi kedin (desen ve renk fotoğraftan)</li>
-        <li>Tüm hatırlatıcılar, su sayacı, Pomodoro</li>
-        <li>4 kişiliğin tamamı, Türkçe ve İngilizce balonlar</li>
-        <li>Ek kediler: yakında</li>
+</header>
+<main id="icerik">
+<section class="hero" aria-labelledby="baslik">
+  <div class="wrap">
+    <div>
+      <span class="rozet"><img class="pixel" src="ikon-pati.svg" width="16" height="14" alt="">Windows 10 ve 11 · çok yakında</span>
+      <h1 id="baslik">Kendi <em>kedin</em>,<br>ekranında.</h1>
+      <p class="giris">Kedo, görev çubuğunun üstünde yaşayan sevimli bir pixel art kedi. Sen çalışırken dolaşır, laf atar; su içmeyi, kalkıp gerinmeyi ve mola vermeyi hatırlatır. İstersen renklerini kendi kedinin fotoğrafından alır.</p>
+      <div class="dugmeler">
+        <a class="btn ana" href="#haber-ver">Çıkınca haber ver</a>
+        <span class="btn store" aria-disabled="true"><span><small>Yakında</small><b>Microsoft Store</b></span></span>
+      </div>
+      <ul class="guven" role="list">
+        <li><img class="pixel" src="ikon-kilit.svg" width="20" height="18" alt="">Fotoğrafın bilgisayarından çıkmaz</li>
+        <li><img class="pixel" src="ikon-kalp.svg" width="20" height="18" alt="">Abonelik yok</li>
       </ul>
-      <!-- PADDLE / STORE: Satış açılınca bu düğme "Siteden al" + "Microsoft Store'dan al" ikilisiyle değişecek -->
-      <a class="btn primary" href="#bekleme">Çıkınca haber ver</a>
-      <p class="small">Satış açıldığında Kedo'yu bu siteden ya da Microsoft Store'dan aynı fiyatla alabileceksin.</p>
     </div>
-  </section>
+    <div class="sahne" id="sahne" role="img" aria-label="Sarman pixel art kedi masaüstünde görev çubuğunun üstünde yürüyor, oturuyor ve konuşma balonunda su içmeyi hatırlatıyor." data-balonlar='[&quot;Su içme vakti! Bir bardak alalım mı?&quot;, &quot;Aferin! Bugün 3/8 bardak&quot;, &quot;Odak modu! 25 dakika boyunca sessizce uyuyacağım.&quot;]'>
+      <i class="bulut" style="left:66%;top:62%;width:90px;height:26px"></i>
+      <i class="bulut" style="left:12%;top:68%;width:60px;height:18px"></i>
+      <div class="pencere"><div class="bar"><i></i><i></i><i></i></div>
+        <div class="satir" style="width:60%"></div><div class="satir" style="width:80%"></div><div class="satir" style="width:45%"></div><div class="satir" style="width:70%"></div><div class="satir" style="width:55%"></div></div>
+      <div class="pomo"><small>ODAK</small><span class="sayac">25:00</span><div class="su"><b></b><b></b><b></b><b class="bos"></b><b class="bos"></b></div></div>
+      <div class="gorev"><i></i><i></i><i></i><i></i></div>
+      <div class="kedi"></div><div class="balon" aria-hidden="true"></div>
+    </div>
+  </div>
+</section>
 
-  <section id="bekleme">
-    <h2>Çıkınca haber verelim</h2>
-    <!-- FORM: Bir e-posta servisine bağlanacak (action boş). Onay kutusu zorunlu ve önceden işaretli değil. -->
-    <form class="wait" action="" method="post" onsubmit="return false">
-      <input type="email" name="email" placeholder="e-posta adresin" required>
-      <label><input type="checkbox" name="consent" required> Kedo'nun çıkışı ve kampanyaları hakkında e-posta almayı kabul ediyorum. İstediğim zaman ayrılabilirim.</label>
-      <label>Verilerinin nasıl işlendiğini <a href="gizlilik.html">Gizlilik ve KVKK Aydınlatma Metni</a>'nde okuyabilirsin.</label>
-      <button class="btn primary" type="submit">Haber ver</button>
-    </form>
-  </section>
+<section id="nasil" class="nasil" aria-labelledby="nasil-b">
+  <div class="wrap">
+    <p class="ust-yazi">Üç adımda</p>
+    <h2 id="nasil-b">Kedin, bir fotoğraf uzağında</h2>
+    <ol class="adimlar" role="list"><li class="adim"><div class="gorsel" aria-hidden="true"><div class="foto-cerceve"><div><img class="pixel" src="ikon-foto.svg" width="40" height="40" alt=""></div></div></div><h3>Kedini seç ya da fotoğrafını ver</h3><p>9 hazır kediden birini seç ya da kedinin net bir fotoğrafını aç. Fotoğraf bilgisayarında işlenir, hiçbir yere yüklenmez.</p></li><li class="adim"><div class="gorsel" aria-hidden="true"><div class="dikis"><div class="paletler"><b style="background:#E8A04E"></b><b style="background:#C9622A"></b><b style="background:#F2C48F"></b><b style="background:#A6D46A"></b></div><div class="ok">desen: tekir</div></div></div><h3>Kedo deseni bulur</h3><p>Tekir mi, Siyam mı, smokin mi? Desen ve renkler kendiliğinden seçilir, beğenmediğini tek tıkla düzeltirsin.</p></li><li class="adim"><div class="gorsel" aria-hidden="true"><div class="mini-bar"><div class="kedi-otur"></div></div></div><h3>Görev çubuğunda yaşar</h3><p>Yürür, oturur, uyur, konuşur. Sevmek için tıkla, sürükleyip havaya kaldır, sağ tıkla menüyü aç.</p></li></ol>
+    <p class="not">Fotoğraftan renk alma tam sürümde. Ücretsiz sürümde 9 hazır kediyle başlarsın.</p>
+  </div>
+</section>
 
-  <section id="sss">
-    <h2>Sık sorulanlar</h2>
-    <details><summary>Fotoğrafım bir yere yükleniyor mu?</summary><p>Hayır. Fotoğrafın bilgisayarında, cihazdaki küçük bir modelle işlenir; hiçbir yere yüklenmez.</p></details>
-    <details><summary>Kedi birebir benim kedim gibi mi olacak?</summary><p>Kedo fotoğraftan kedine en yakın deseni ve renkleri seçer, istersen elle düzeltirsin. Sonuç kedine benzeyen pixel art bir kedidir, fotoğrafın birebir kopyası değildir.</p></details>
-    <details><summary>Hangi sistemlerde çalışır?</summary><p>Windows 10 ve Windows 11. Şimdilik tek monitörde çalışır.</p></details>
-    <details><summary>Nereden satın alabileceğim?</summary><p>İki yol olacak, fiyat aynı. <b>Microsoft Store:</b> Kedo'yu Store'dan indirip tam sürümü Store hesabınla alırsın. <b>Bu site:</b> ödemeden sonra e-postana bir lisans anahtarı gelir; Kedo'yu Store'dan ücretsiz indirip anahtarı girdiğinde tam sürüm açılır.</p></details>
-    <details><summary>Abonelik var mı?</summary><p>Hayır. Bir kez öder, sonsuza kadar kullanırsın.</p></details>
-    <details><summary>İade alabilir miyim?</summary><p>Siteden alımlarda 14 gün içinde sebep belirtmeden iade isteyebilirsin. Ayrıntılar <a href="iade.html">İade Politikası</a>'nda.</p></details>
-  </section>
-</div>
+<section id="ozellikler" class="ozellikler" aria-labelledby="ozellikler-b">
+  <div class="wrap">
+    <p class="ust-yazi">Kedo neler yapar?</p>
+    <h2 id="ozellikler-b">Sevimli ama işe yarar</h2>
+    <div class="izgara"><article class="kart"><div class="ikon su"><img src="ikon-su.svg" width="36" height="36" alt=""></div><h3>Su sayacı</h3><p>Su içme zamanını hatırlatır. “İçtim!” dersen sayar: “Bugün 3/8 bardak”. Hedefe ulaşınca kutlar.</p></article><article class="kart"><div class="ikon pe"><img src="ikon-pomodoro.svg" width="36" height="36" alt=""></div><h3>Pomodoro</h3><p>Sen odaklanırken kedin uyur, hiç rahatsız etmez. Süre dolunca mola, 4 turda bir uzun mola.</p></article><article class="kart"><div class="ikon sar"><img src="ikon-mola.svg" width="36" height="36" alt=""></div><h3>Mola ve duruş</h3><p>Kalkıp gerinmeyi ve dik oturmayı hatırlatır. “Her gün 21:00” gibi kendi hatırlatıcılarını da eklersin.</p></article><article class="kart"><div class="ikon su"><img src="ikon-goz.svg" width="36" height="36" alt=""></div><h3>Göz molası</h3><p>20-20-20 kuralıyla belli aralıklarla ekrandan uzağa bakmanı söyler.</p></article><article class="kart"><div class="ikon ne"><img src="ikon-kisilik.svg" width="36" height="36" alt=""></div><h3>4 kişilik</h3><p>Neşeli, huysuz, tembel ya da şımarık. Hem konuşması hem huyu değişir; adını yazarsan sana adınla seslenir.</p></article><article class="kart"><div class="ikon sar"><img src="ikon-oyun.svg" width="36" height="36" alt=""></div><h3>Rahatsız etmez</h3><p>Tam ekran oyun ya da filmde gizlenir. Başında değilsen uyur, döndüğünde “Hoş geldin!” der.</p></article></div>
+  </div>
+</section>
 
+<section class="kisilik" aria-labelledby="kisilik-b">
+  <div class="wrap">
+    <p class="ust-yazi">Kedin sana ne der?</p>
+    <h2 id="kisilik-b">Dört kişilik, tek kedi</h2>
+    <p class="alt-baslik">Kişiliği seç, balonlar değişsin.</p>
+    <div class="sekmeler" role="tablist" aria-label="Kedin sana ne der?"><button class="sekme" role="tab" id="sekme-neseli" data-k="neseli" aria-selected="true" aria-controls="balonlar">Neşeli</button><button class="sekme" role="tab" id="sekme-huysuz" data-k="huysuz" aria-selected="false" aria-controls="balonlar" tabindex="-1">Huysuz</button><button class="sekme" role="tab" id="sekme-tembel" data-k="tembel" aria-selected="false" aria-controls="balonlar" tabindex="-1">Tembel</button><button class="sekme" role="tab" id="sekme-simarik" data-k="simarik" aria-selected="false" aria-controls="balonlar" tabindex="-1">Şımarık</button></div>
+    <div class="sohbet">
+      <div class="kedi-buyuk" role="img" aria-label="Sarman pixel art kedi oturmuş, konuşuyor."></div>
+      <div class="balonlar" id="balonlar" role="tabpanel" aria-labelledby="sekme-neseli" aria-live="polite"><div class="b"><small>Su</small>Pati pati… su zamanı!</div><div class="b"><small>Sevilince</small>Hıhı, oradan kaşı.</div><div class="b"><small>Hedefte</small>Bugünkü su hedefini tamamladın! Gurur duyuyorum.</div></div>
+    </div>
+  </div>
+  <script type="application/json" id="kisilik-veri">{"neseli":[["Su","Pati pati… su zamanı!"],["Sevilince","Hıhı, oradan kaşı."],["Hedefte","Bugünkü su hedefini tamamladın! Gurur duyuyorum."]],"huysuz":[["Mola","Kalk biraz. Sandalye seni yutacak."],["Su","Ben suyumu içtim. Sıra sende."],["Duruş","Dik otur. Utandırıyorsun beni."]],"tembel":[["Su","Bir bardak su… sonra hep beraber uyuruz."],["Duruş","Dik otur… ya da benim gibi yayıl, o da olur."],["Odak","25 dakika uyuyabilir miyim? Harika."]],"simarik":[["Göz","Ekrana değil bana bak!"],["Duruş","Dik otur da kucağına rahat yerleşeyim."],["Sevilince","Daha! Daha!"]]}</script>
+</section>
+
+<section class="kediler" aria-labelledby="kediler-b">
+  <div class="wrap">
+    <p class="ust-yazi">Hazır kediler</p>
+    <h2 id="kediler-b">Seninki hangisine benziyor?</h2>
+    <p class="alt-baslik">Fotoğraf vermek istemezsen 9 hazır kediden biriyle başla; deseni ve rengi sonra değiştirirsin.</p>
+    <div class="kediler-serit"><img src="kediler_tr.png" width="1500" height="420" loading="lazy" decoding="async" alt="Kedo&#x27;daki dokuz hazır kedi: sarman, gri tekir, kahve tekir, kara kedi, beyaz, smokin, üç renkli, mavi-gri ve Siyam."></div>
+    <figure class="pozlar">
+      <div class="kediler-serit"><video class="tembel-video" muted loop playsinline preload="none" poster="pozlar_tr_poster.png" width="1500" height="300" aria-label="Kedo&#x27;nun dokuz hareketi: oturur, yürür, uyur, gerinir, esner, yalanır, havada sallanır, sevilir, yayılır.">
+        <source src="pozlar_tr.webm" type="video/webm"><source src="pozlar_tr.mp4" type="video/mp4"></video></div>
+      <figcaption>Yürür, uyur, gerinir, esner… Tıklarsan sevilir, sürüklersen havaya kalkar.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section id="fiyat" class="satis" aria-labelledby="fiyat-b">
+  <div class="wrap">
+    <p class="ust-yazi">Fiyat</p>
+    <h2 id="fiyat-b">Bir kez al, hep senin</h2>
+    <div class="satis-izgara">
+      <div class="fiyat">
+        <span class="rozet etiket">Abonelik yok</span>
+        <h3 class="fiyat-baslik">Kedo tam sürüm</h3>
+        <p class="tutar tutar-yakinda">Fiyat çıkışta açıklanacak</p>
+        <p class="fiyat-alt">Ödeme ekranında yerel para biriminde gösterilir.</p>
+        <ul><li>Fotoğraftan desen ve renk: kendi kedin</li><li>4 kişiliğin hepsi, adınla seslenme</li><li>Göz, duruş ve kendi hatırlatıcıların</li><li>Su sayacı, mola hatırlatıcısı ve Pomodoro (bunlar ücretsiz sürümde de var)</li><li>Türkçe ve İngilizce balonlar</li></ul>
+        <p class="fiyat-alt">Kedo&#x27;yu önce ücretsiz dene, beğenirsen tam sürüme geç.</p>
+        <a class="btn" href="#haber-ver" style="width:100%;justify-content:center">Satış açılınca haber ver</a>
+      </div>
+      <div class="bekleme" id="haber-ver">
+        <p class="ust-yazi bekleme-ust">Haber ver</p>
+        <h3>Çıkınca ilk sen öğren</h3>
+        <p>Kedo çıktığında haber almak için TikTok&#x27;ta takip et ya da bize “haber ver” yazan bir e-posta at.</p>
+        <div class="dugmeler">
+          <a class="btn koyu" href="https://www.tiktok.com/@my_kedoo" rel="noopener" target="_blank">TikTok&#x27;ta takip et<span class="gizli"> (yeni sekmede açılır)</span></a>
+          <a class="btn acik" href="mailto:mykedoo@proton.me?subject=Kedo%20%C3%A7%C4%B1k%C4%B1nca%20haber%20ver">E-posta at</a>
+        </div>
+        <p class="kucuk-not">Ayrıntılar <a href="gizlilik.html">Gizlilik ve KVKK Aydınlatma Metni</a>'nde.</p>
+        <div class="store-satiri">
+          <span class="btn store" aria-disabled="true"><span><small>Yakında</small><b>Microsoft Store</b></span></span>
+          <span>Store sayfası açılınca bu düğme etkinleşecek.</span>
+        </div>
+        <div class="kedi-kose" aria-hidden="true"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="sss" aria-labelledby="sss-b">
+  <div class="wrap">
+    <p class="ust-yazi">SSS</p>
+    <h2 id="sss-b">Sık sorulanlar</h2>
+    <div class="sss-liste"><details open><summary>Fotoğrafım bir yere yükleniyor mu?</summary><p>Hayır. Fotoğrafın bilgisayarında, cihazdaki küçük bir modelle işlenir; hiçbir yere yüklenmez. Kedo hiçbir veriyi internete göndermez.</p></details><details><summary>Kedi birebir benim kedim gibi mi olacak?</summary><p>Kedo fotoğraftan kedine en yakın deseni ve renkleri seçer, istersen elle düzeltirsin. Sonuç kedine benzeyen sevimli bir çizimdir, fotoğrafın birebir kopyası değildir. En iyisi önden, iyi ışıkta çekilmiş bir fotoğraf.</p></details><details><summary>Hangi bilgisayarlarda çalışır?</summary><p>Windows 10 ve Windows 11. Şimdilik tek monitörde.</p></details><details><summary>Oyun oynarken ya da film izlerken araya girer mi?</summary><p>Hayır. Tam ekran bir uygulama açıkken kendini gizler. Bir saatlik sessiz mod da var.</p></details><details><summary>Ücretsiz sürümde neler var?</summary><p>9 hazır kedi, su ve mola hatırlatıcıları, su sayacı ve Pomodoro. Fotoğraftan renk alma, 4 kişilik, göz ve duruş hatırlatıcıları, kendi hatırlatıcıların ve adınla seslenme tam sürümde.</p></details><details><summary>Nereden alabileceğim?</summary><p>Microsoft Store'dan. Ücretsiz indirip tam sürümü Store hesabınla açacaksın. Satış açılınca bekleme listesine e-posta atarız.</p></details><details><summary>Abonelik var mı?</summary><p>Hayır. Bir kez öder, hep kullanırsın.</p></details><details><summary>Bir sorun olursa kime yazarım?</summary><p><a href="mailto:mykedoo@proton.me">mykedoo@proton.me</a> adresine. Genelde birkaç gün içinde dönüyoruz.</p></details></div>
+  </div>
+</section>
+</main>
 <footer>
   <div class="wrap">
-    <a href="gizlilik.html">Gizlilik ve KVKK</a>
-    <a href="kosullar.html">Kullanım Koşulları</a>
-    <a href="iade.html">İade Politikası</a>
-    <a href="https://www.tiktok.com/@my_kedoo" rel="noopener">TikTok @my_kedoo</a>
-    <a href="mailto:mykedoo@proton.me">mykedoo@proton.me</a>
-    <p>© 2026 Kedo</p>
+    <div class="alt-izgara">
+      <div><a class="logo" href="./" aria-label="mykedoo ana sayfa"><img class="pixel" src="profil-sarman.png" width="38" height="38" alt=""><b style="font-weight:inherit">my<span>kedoo</span></b></a>
+        <p class="ozet">Görev çubuğunda yaşayan, sana su içmeyi hatırlatan kedi. Kedo&#x27;yu mykedoo yapar.</p></div>
+      <nav aria-label="Bizi takip et"><h2 class="h4">Bizi takip et</h2><a href="https://www.tiktok.com/@my_kedoo" rel="noopener">TikTok @my_kedoo</a><a href="mailto:mykedoo@proton.me">mykedoo@proton.me</a></nav>
+      <nav aria-label="Yasal"><h2 class="h4">Yasal</h2><a href="gizlilik.html">Gizlilik ve KVKK</a><a href="kosullar.html">Kullanım Koşulları</a><a href="iade.html">İade Politikası</a></nav>
+    </div>
+    <div class="kucuk"><span>© 2026 mykedoo</span><span>Türkçe · <a href="en.html" hreflang="en" lang="en">English</a></span></div>
   </div>
 </footer>
-<script src="demo.js"></script>
+<script src="site.js" defer></script>
 </body>
 </html>
