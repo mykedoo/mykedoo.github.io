@@ -223,7 +223,6 @@ footer .kucuk{margin-top:40px;padding-top:20px;border-top:1px solid #443B4A;font
 .guven,.adimlar{list-style:none;padding:0}
 .guven li{display:inline-flex;align-items:center;gap:8px}
 .guven img{width:20px;height:18px}
-.btn.store{cursor:default}
 .btn.store[aria-disabled=true]:hover,.btn.store[aria-disabled=true]:active{transform:none;box-shadow:var(--golge-kucuk)}
 .nasil{padding-top:40px}
 .not{text-align:center;color:var(--soluk);margin:40px auto 0;max-width:620px;font-size:.95rem}
@@ -283,3 +282,9 @@ mark.yer{background:#FFF3CD;color:inherit;padding:0 2px;border-radius:3px}
 .bekleme .bd-form .onay input{margin-top:3px;width:18px;height:18px;flex:none;accent-color:var(--murekkep)}
 .bekleme .kucuk-not.alt{margin:18px 0 8px;font-weight:700}
 @media (max-width:620px){.bekleme .bd-form .satir{flex-direction:column}.bekleme .bd-form .btn{justify-content:center}}
+
+/* iki mağaza düğmesi ve Mac notu (26.12): önce indirme, altta takip */
+.bekleme .store-satiri{margin-top:0;padding-top:0;border-top:0}
+.bekleme .mac-not{max-width:none;margin-top:14px}
+.bekleme .takip{position:relative;z-index:1;margin-top:22px;padding:20px 112px 0 0;border-top:2px dashed rgba(51,35,26,.35)}
+@media (max-width:620px){.bekleme .store-satiri .btn{width:100%;justify-content:center}.bekleme .takip{padding-right:0;padding-bottom:84px}}

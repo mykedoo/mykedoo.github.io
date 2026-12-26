@@ -106,4 +106,12 @@
   } else if (azHareket) {
     Array.prototype.forEach.call(vids, function (v) { v.setAttribute('controls', ''); });
   }
+
+  // 4) "Nasıl açılır?" bağlantısı ilgili soruyu açık getirir
+  function soruyuAc() {
+    var d = location.hash === '#mac' && document.getElementById('mac');
+    if (d) { d.open = true; d.scrollIntoView(); }
+  }
+  window.addEventListener('hashchange', soruyuAc);
+  soruyuAc();
 })();
